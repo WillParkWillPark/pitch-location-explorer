@@ -1,0 +1,15 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# macOS
+.DS_Store
+
+# Raw pitch caches (slimmed copies live in data/)
+*.qs
+
+# rsconnect deploy bookmarks
+rsconnect/
